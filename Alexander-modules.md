@@ -1,4 +1,4 @@
-Question? $\alphs$ 
+Question? $\alpha$ 
 $$2_3$$
 
 $$ 3 + 2 - u + u^2$$
